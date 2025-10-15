@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - PC Builder</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-black text-warning">
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-warning"
+    >
+      <div class="container">
+        <a class="navbar-brand text-warning fw-bold" href="index.html"
+          >PC Builder</a
+        >
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="build-pc.html">Build PC</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="ai-build.html">AI Build</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning active" href="services.html"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="orders.html">Orders</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="cart.html">Cart</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Services Section -->
+    <section class="container py-5">
+      <h2 class="text-center mb-4">Our Services</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark border-warning p-4 text-warning fw-semibold">
+            PC Assembly
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark border-warning p-4 text-warning fw-semibold">
+            Repair Services
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark border-warning p-4 text-warning fw-semibold">
+            Upgrades
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark border-warning p-4 text-warning fw-semibold">
+            Maintenance
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark border-warning p-4 text-warning fw-semibold">
+            Custom Builds
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Booking Form -->
+      <h4 class="mt-5">Book a Service</h4>
+      <form class="border border-warning rounded p-3">
+        <input
+          type="text"
+          class="form-control mb-3 text-black"
+          placeholder="Your Name"
+        />
+        <input
+          type="email"
+          class="form-control mb-3 text-black"
+          placeholder="Your Email"
+        />
+        <select class="form-select mb-3 text-black">
+          <option>Select Service</option>
+          <option>Assembly</option>
+          <option>Repair</option>
+          <option>Upgrade</option>
+          <option>Maintenance</option>
+          <option>Custom Build</option>
+        </select>
+        <textarea
+          class="form-control mb-3 text-black"
+          rows="3"
+          placeholder="Describe your request"
+        ></textarea>
+        <button
+          type="submit"
+          class="btn btn-warning text-black w-100 fw-semibold"
+        >
+          Submit
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-dark text-warning text-center py-3 border-top border-warning"
+    >
+      &copy; 2025 PC Builder. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
